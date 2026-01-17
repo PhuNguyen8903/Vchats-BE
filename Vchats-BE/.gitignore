@@ -1,0 +1,26 @@
+﻿## Build output
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## App settings (secrets)
+appsettings.Development.json
+
+## Logs
+*.log
+
+## Env files
+.env

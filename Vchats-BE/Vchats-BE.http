@@ -1,0 +1,6 @@
+@Vchats_BE_HostAddress = http://localhost:5165
+
+GET {{Vchats_BE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
